@@ -1,0 +1,81 @@
+{
+  "_readme": "Glossaire pour les traductions vers l'ANGLAIS (source francaise). Cle = mot(s) francais (sans importance: majuscules/accents), valeur = anglais. EXEMPLES a verifier et completer par le traducteur.",
+  "names": {},
+  "places": {},
+  "terms": {
+    "janvier": "JANUARY",
+    "fevrier": "FEBRUARY",
+    "mars": "MARCH",
+    "avril": "APRIL",
+    "mai": "MAY",
+    "juin": "JUNE",
+    "juillet": "JULY",
+    "aout": "AUGUST",
+    "septembre": "SEPTEMBER",
+    "octobre": "OCTOBER",
+    "novembre": "NOVEMBER",
+    "decembre": "DECEMBER",
+    "passable": "PASSING",
+    "assez bien": "FAIRLY GOOD",
+    "bien": "GOOD",
+    "tres bien": "VERY GOOD",
+    "excellent": "EXCELLENT",
+    "1ere annee bac": "1ST YEAR BACCALAUREATE",
+    "2eme annee bac": "2ND YEAR BACCALAUREATE",
+    "tronc commun": "COMMON CORE",
+    "sciences mathematiques": "MATHEMATICAL SCIENCES",
+    "sciences physiques": "PHYSICAL SCIENCES",
+    "sciences de la vie et de la terre": "LIFE AND EARTH SCIENCES",
+    "sciences economiques": "ECONOMIC SCIENCES",
+    "sciences agronomiques": "AGRONOMIC SCIENCES",
+    "sciences humaines": "HUMAN SCIENCES",
+    "sciences de la charia": "SHARIA SCIENCES",
+    "sciences et technologies electriques": "SCIENCES AND ELECTRICAL TECHNOLOGIES",
+    "sciences et technologies mecaniques": "SCIENCES AND MECHANICAL TECHNOLOGIES",
+    "sciences et technologies": "SCIENCES AND TECHNOLOGIES",
+    "lettres modernes": "MODERN LITERATURE",
+    "lettres": "LITERATURE",
+    "langue arabe": "ARABIC LANGUAGE",
+    "arts appliques": "APPLIED ARTS"
+  },
+  "patterns": [
+    [
+      "^\\s*dr[\\s.]+(.+)$",
+      "DOUAR \\1"
+    ],
+    [
+      "^\\s*lyc[eé]e\\s+technique\\s+(.+)$",
+      "\\1 TECHNICAL SECONDARY SCHOOL"
+    ],
+    [
+      "^\\s*lyc[eé]e\\s+qualifiant\\s+(.+)$",
+      "\\1 QUALIFYING SECONDARY SCHOOL"
+    ],
+    [
+      "^\\s*lyc[eé]e\\s+(.+)$",
+      "\\1 SECONDARY SCHOOL"
+    ],
+    [
+      "^\\s*coll[eè]ge\\s+(.+)$",
+      "\\1 MIDDLE SCHOOL"
+    ],
+    [
+      "^\\s*[eé]cole\\s+(.+)$",
+      "\\1 SCHOOL"
+    ]
+  ],
+  "academies": {
+    "TANGER-TETOUAN-AL HOCEIMA": "Tangier-Tetouan-Al Hoceima",
+    "L'ORIENTAL": "Oriental",
+    "FES-MEKNES": "Fès-Meknès",
+    "RABAT-SALE-KENITRA": "Rabat-Salé-Kénitra",
+    "BENI MELLAL-KHENIFRA": "Béni Mellal-Khénifra",
+    "CASABLANCA-SETTAT": "Casablanca-Settat",
+    "MARRAKECH-SAFI": "Marrakech-Safi",
+    "DRAA-TAFILALET": "Drâa-Tafilalet",
+    "SOUSS-MASSA": "Souss-Massa",
+    "GUELMIM-OUED NOUN": "Guelmim-Oued Noun",
+    "LAAYOUNE-SAKIA EL HAMRA": "Laâyoune-Sakia El Hamra",
+    "DAKHLA-OUED ED-DAHAB": "Dakhla-Oued Ed-Dahab"
+  }
+}
